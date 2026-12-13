@@ -2,30 +2,18 @@
 
 **Discover Local. Connect Directly. Shop Smarter.**
 
-Smiley is a hyperlocal product discovery platform designed to bridge the gap between local retailers and digital consumers. It enables local businesses to establish their digital presence, showcase their product catalogs, and connect with customers within their geographical vicinity.
-
-Unlike conventional e-commerce platforms that primarily focus on online transactions and delivery, Smiley focuses on **product discoverability at the local level**, helping customers explore products available in nearby physical stores.
-
----
-
-## Overview
-
-Local retailers often struggle to establish an online presence, while customers have limited visibility into the products offered by nearby stores.
-
-Smiley addresses this disconnect through a centralized platform where shopkeepers can publish their product listings and customers can discover local products through an interactive, location-aware experience.
-
-The platform aims to make local commerce more accessible, discoverable, and digitally connected.
+Smiley is a hyperlocal product discovery platform that connects local retailers with nearby customers. It enables shopkeepers to showcase their products digitally while helping customers discover products available in nearby physical stores.
 
 ## Core Features
 
-- **Location-Based Discovery:** Discover nearby shops and products using geographical location.
-- **Business Profiles:** Dedicated profiles for shopkeepers to establish their digital presence.
-- **Product Management:** Create and manage product listings with images, names, descriptions, and pricing.
-- **Interactive Product Feed:** Explore products published by local businesses.
-- **User Authentication:** Secure authentication and role-based functionality for customers and shopkeepers.
-- **Direct Communication:** Connect customers with shopkeepers regarding product inquiries.
-- **Cloud-Based Media Storage:** Product image management through Cloudinary.
-- **Geospatial Search:** Location-aware discovery using MongoDB geospatial capabilities.
+- **Location-Based Discovery:** Find nearby shops using geographical coordinates.
+- **Business Profiles:** Dedicated profiles for shopkeepers.
+- **Product Management:** Create and manage product listings.
+- **Interactive Product Feed:** Explore products from local businesses.
+- **Authentication:** JWT-based authentication and role-based functionality.
+- **Real-Time Communication:** WebSocket-based bidirectional communication between connected clients and backend.
+- **Geospatial Search:** MongoDB GeoJSON and 2dsphere indexing.
+- **Cloud Media Storage:** Product image management using Cloudinary.
 
 ## Technology Stack
 
@@ -34,33 +22,29 @@ The platform aims to make local commerce more accessible, discoverable, and digi
 | Frontend | React.js, JavaScript |
 | Backend | Node.js, Express.js |
 | Database | MongoDB, Mongoose |
-| Authentication | JSON Web Tokens (JWT) |
+| Real-Time Communication | WebSocket |
+| In-Memory Data Store | Redis |
+| Authentication | JWT |
 | Media Storage | Cloudinary |
-| API Architecture | RESTful APIs |
-| Development Tools | Git, GitHub, Postman |
+| Containerization | Docker |
+| Tools | Git, GitHub, Postman |
 
 ## System Architecture
 
 Smiley follows a client-server architecture:
 
-1. **Frontend:** React.js provides the user interface and communicates with backend services through API requests.
-2. **Backend:** Node.js and Express.js handle business logic, authentication, product management, and location-based operations.
-3. **Database:** MongoDB stores user profiles, shop information, product details, and geographical coordinates.
-4. **Media Management:** Cloudinary handles product image uploads and media delivery.
-
-## Project Vision
-
-The long-term vision of Smiley is to build a digital ecosystem for local commerce where physical stores can become discoverable online without requiring a complete transition to traditional e-commerce.
-
-By connecting geographical proximity with product discovery, Smiley aims to strengthen the relationship between local businesses and their surrounding communities.
+1. **Frontend:** React.js handles the user interface and communicates with backend services.
+2. **Backend:** Node.js and Express.js manage business logic, authentication, and RESTful APIs.
+3. **Database:** MongoDB stores users, shops, products, and geographical coordinates.
+4. **WebSocket:** Enables persistent, full-duplex communication for real-time events.
+5. **Redis:** Supports in-memory backend operations.
+6. **Cloudinary:** Handles product image storage and delivery.
 
 ## Future Enhancements
 
 - Real-time product availability synchronization.
-- Advanced product discovery and personalized recommendations.
-- WhatsApp-based product publishing for shopkeepers.
-- Real-time notifications and communication.
-- Expanded search, filtering, and discovery capabilities.
+- Advanced product recommendations.
+- WhatsApp-based product publishing.
 - Online ordering and payment integration.
 
 ---
@@ -70,4 +54,3 @@ By connecting geographical proximity with product discovery, Smiley aims to stre
 **Tabrez Khan**
 
 Full-Stack Developer | Software Engineering
-
